@@ -48,4 +48,11 @@ Repository Goals
 - Build practical software projects.
 - Learn Git and GitHub.
 - Develop a strong foundation for AI engineering.
-- 
+
+3. Number Guessing Game
+
+- Generates a random number .
+- Allows repeated guesses until the corrected answer is found .
+- Gives hints when guesses are too high or too low.
+- Counts the number of attempts.
+- Handles invalid input.
